@@ -1,0 +1,21 @@
+{
+  "name": "lark-relation-graph-widget",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "飞书多维表格插件：人脉关系图谱",
+  "output": "dist",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@lark-base-open/js-sdk": "^1.0.2",
+    "relation-graph": "^2.2.0",
+    "vue": "^3.4.38"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.1.2",
+    "vite": "^5.4.2"
+  }
+}
